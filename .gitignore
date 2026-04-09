@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.local
+coverage/
+.DS_Store
+*.env
+!*.env.example
+.vscode/
+.idea/
+*.swp
+*.swo
+.cache/
+tmp/
+temp/
